@@ -13,7 +13,11 @@ SECRET_KEY = config('SECRET_KEY', default='clave-segura')
 DEBUG = True
 
 # Hosts permitidos
-ALLOWED_HOSTS = [h.strip() for h in config('ALLOWED_HOSTS', default='*').split(',')]
+ALLOWED_HOSTS = [
+    "localhost",
+    "127.0.0.1",
+    "gbenvenuto54.pythonanywhere.com",
+]
 
 # Application definition
 INSTALLED_APPS = [
